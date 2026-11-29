@@ -336,12 +336,15 @@ export class App {
     const pole = e.obj?.axes[2];
     if (pole) {
       // sit on the sunlit side of the equator / ring plane, ~20° above it
-      const sunSide = Math.sign(toSun[0] * pole[0] + toSun[1] * pole[1] + toSun[2] * pole[2]) || 1;
+      const sinSun = toSun[0] * pole[0] + toSun[1] * pole[1] + toSun[2] * pole[2];
+      const sunSide = Math.sign(sinSun) || 1;
+      // at least 20° above the plane, more when the Sun itself is high (e.g. Uranus near solstice)
+      const elev = Math.min(1.2, Math.max(0.36, Math.abs(Math.asin(Math.max(-1, Math.min(1, sinSun)))) - 0.1));
       const k = d[0] * pole[0] + d[1] * pole[1] + d[2] * pole[2];
       d = [d[0] - pole[0] * k, d[1] - pole[1] * k, d[2] - pole[2] * k];
       const n = Math.hypot(d[0], d[1], d[2]) || 1;
-      const s20 = Math.sin(0.36), c20 = Math.cos(0.36);
-      d = [(d[0] / n) * c20 + pole[0] * s20 * sunSide, (d[1] / n) * c20 + pole[1] * s20 * sunSide, (d[2] / n) * c20 + pole[2] * s20 * sunSide];
+      const se = Math.sin(elev), ce = Math.cos(elev);
+      d = [(d[0] / n) * ce + pole[0] * se * sunSide, (d[1] / n) * ce + pole[1] * se * sunSide, (d[2] / n) * ce + pole[2] * se * sunSide];
     }
     const el = Math.asin(Math.max(-1, Math.min(1, d[1])));
     return { az: Math.atan2(d[0], d[2]), el: Math.max(-1.45, Math.min(1.45, el)) };

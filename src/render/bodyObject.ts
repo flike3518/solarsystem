@@ -135,7 +135,8 @@ export class BodyObject {
       this.rings.renderOrder = 4;
       this.group.add(this.rings);
     }
-    if (def.id === 'moon') this.umbraGlow.setRGB(0.55, 0.13, 0.03).multiplyScalar(0.035);
+    // light refracted through Earth's atmosphere into its umbra: the coppery totally-eclipsed Moon
+    if (def.id === 'moon') this.umbraGlow.setRGB(0.62, 0.17, 0.05).multiplyScalar(0.16);
   }
 
   /** Effective radius used for picking/zoom limits (km). */

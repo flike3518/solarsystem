@@ -187,7 +187,7 @@ export const BODIES: BodyDef[] = [
     textures: { color: 'color' }, rotation: A('Uranus'), orbit: P('Uranus'), gm: 5793951.3, rank: 1,
     atmosphere: { height: 900, rayleigh: [3.0e-4, 5.5e-4, 9.0e-4], rayleighH: 50, mie: [5e-5, 5e-5, 5e-5], mieH: 60, mieG: 0.6, intensity: 0.7 },
     rings: {
-      inner: 41800, outer: 51200, color: [0.42, 0.42, 0.44], opacity: 0.55,
+      inner: 41800, outer: 51200, color: [0.5, 0.5, 0.52], opacity: 0.9,
       bands: [
         { r: 41837, w: 1.6, opacity: 0.3 }, { r: 42234, w: 2, opacity: 0.3 }, { r: 42571, w: 2.5, opacity: 0.3 }, { r: 44718, w: 7, opacity: 0.4 },
         { r: 45661, w: 8, opacity: 0.35 }, { r: 47176, w: 2, opacity: 0.2 }, { r: 47627, w: 2, opacity: 0.4 }, { r: 48300, w: 6.7, opacity: 0.4 },
