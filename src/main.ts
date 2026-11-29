@@ -39,6 +39,8 @@ async function main() {
     app.focus('earth', { instant: true, distance: 42000, az: 1.25, el: 0.32 });
     app.controls.update(0);
     setTimeout(() => app.focus('earth', { distance: 26000, duration: 3 }), 400);
+    // on phones keep the opening view clear; the info card opens on the next selection
+    if (innerWidth < 860) setTimeout(() => document.querySelector('.info')?.classList.remove('open'), 450);
   }
   app.start();
   document.body.classList.add('ready');

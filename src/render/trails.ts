@@ -45,6 +45,7 @@ uniform float uOpacity;
 uniform float uHead;
 uniform float uMinAlpha;
 uniform float uFuture;
+uniform float uFutureSpan;
 uniform float uFadeSpan;
 uniform float uWidth;
 varying float vPhase;
@@ -53,8 +54,9 @@ void main() {
   #include <logdepthbuf_fragment>
   float a;
   float age = uHead - vPhase;
-  if (age < 0.0) a = uFuture;
+  if (age < 0.0) a = -age < uFutureSpan ? uFuture : 0.0;
   else a = mix(1.0, uMinAlpha, pow(clamp(age / uFadeSpan, 0.0, 1.0), 0.7));
+  if (a <= 0.0) discard;
   // anti-aliased edge: the quad is one pixel wider than the line
   float px = abs(vSide) * (uWidth + 1.0);
   float edge = clamp(uWidth * 0.5 + 0.5 - px * 0.5, 0.0, 1.0);
@@ -100,6 +102,7 @@ export class TrailLine {
         uHead: { value: 1 },
         uMinAlpha: { value: 0.08 },
         uFuture: { value: 0.18 },
+        uFutureSpan: { value: 1e9 },
         uFadeSpan: { value: 1 },
         uWidth: { value: width },
         uResolution: TrailLine.resolution,

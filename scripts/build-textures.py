@@ -64,10 +64,18 @@ def save(img, path, quality, alpha_quality=None):
     return path.stat().st_size
 
 
-def resize(img, w):
-    if img.width == w:
+def resize(img, w, h=None, method=Image.LANCZOS):
+    size = (w, h or max(1, round(img.height * w / img.width)))
+    if img.size == size:
         return img
-    return img.resize((w, max(1, round(img.height * w / img.width))), Image.LANCZOS)
+    if img.mode == "RGBA":
+        # Pillow premultiplies alpha when resizing RGBA, which would wipe the colour
+        # under transparent pixels; our alpha channels carry data, so resize separately.
+        rgb = img.convert("RGB").resize(size, method)
+        a = img.getchannel("A").resize(size, method)
+        rgb.putalpha(a)
+        return rgb
+    return img.resize(size, method)
 
 
 def build_map(body, name, kind, src, manifest):
@@ -79,7 +87,7 @@ def build_map(body, name, kind, src, manifest):
     elif kind == "ring":
         img = Image.open(T / src).convert("RGBA")
         # The strip is constant along its short axis: average it to a thin band.
-        img = img.resize((4096, 8), Image.BOX)
+        img = resize(img, 4096, 8, Image.BOX)
     else:
         img = Image.open(T / src).convert("RGB")
     tiers = [img.width] if kind == "ring" else tiers_for(img.width)

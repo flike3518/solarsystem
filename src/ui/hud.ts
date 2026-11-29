@@ -71,6 +71,7 @@ export class Hud {
   private frame = 0;
   private lastHashWrite = 0;
   private eventsCache: { ut: number; list: SkyEvent[] } | null = null;
+  private eventFilter = 'all';
   private toastEl!: HTMLElement;
 
   constructor(readonly app: App, root: HTMLElement) {
@@ -289,10 +290,17 @@ export class Hud {
     }
     const list = this.eventsCache.list.slice(0, 60);
     const ms = missionMilestones(app.spacecraft).filter((e) => e.ut < ut).slice(-10).reverse();
+    const f = this.eventFilter;
+    const groups: Record<string, SkyEvent['kind'][]> = {
+      all: [], eclipses: ['eclipse-solar', 'eclipse-lunar', 'transit'], planets: ['opposition', 'elongation', 'apsis', 'season'], moon: ['moon'], spacecraft: ['spacecraft'],
+    };
+    const shown = list.map((e, i) => ({ e, i })).filter(({ e }) => f === 'all' || groups[f].includes(e.kind));
     this.events.innerHTML = `<h2>Upcoming events <span class="muted">from ${fmtDate(ut).date}</span></h2>
-      <div class="ev-list">${list.map((e, i) => evRow(e, i, ut)).join('')}</div>
+      <div class="chips">${Object.keys(groups).map((k) => `<button class="chip${k === f ? ' on' : ''}" data-f="${k}">${k[0].toUpperCase() + k.slice(1)}</button>`).join('')}</div>
+      <div class="ev-list">${shown.map(({ e, i }) => evRow(e, i, ut)).join('') || '<p class="muted">Nothing in the next three years.</p>'}</div>
       <h2 class="ev-h2">Recent spacecraft milestones</h2>
       <div class="ev-list">${ms.map((e, i) => evRow(e, 1000 + i, ut)).join('')}</div>`;
+    this.events.querySelectorAll<HTMLButtonElement>('.chip').forEach((b) => b.addEventListener('click', () => { this.eventFilter = b.dataset.f!; this.renderEvents(); }));
     this.events.querySelectorAll<HTMLButtonElement>('.ev').forEach((b) => {
       b.addEventListener('click', () => {
         const i = +b.dataset.i!;
@@ -357,13 +365,18 @@ export class Hud {
         <dl class="facts">${Object.entries(facts).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`;
     } else if (e.craft) {
       const m = e.craft.meta;
-      const enc = e.craft.encounters.map((x) => `<li><button class="link" data-jd="${x.jd}" data-c="${x.center}">${app.entities.get(x.center)?.name ?? x.center}</button><span>${fmtDay(x.jd - J2000)}</span><span class="muted">${fmtDistance(x.distance)}</span></li>`).join('');
+      const enc = e.craft.encounters.map((x) => {
+        const nm = app.entities.get(x.center)?.name ?? x.center;
+        const when = x.tour ? `${utToDate(x.start - J2000).getUTCFullYear()}–${utToDate(x.stop - J2000).getUTCFullYear()}` : fmtDay(x.jd - J2000);
+        const what = x.tour ? `orbital tour · closest ${fmtDistance(x.distance)}` : `flyby · ${fmtDistance(x.distance)} from centre`;
+        return `<li><button class="link" data-jd="${x.jd}" data-c="${x.center}">${nm}</button><span>${when}</span><span class="muted">${what}</span></li>`;
+      }).join('');
       html = `<div class="info-kind" style="--c:${m.color}">Spacecraft · JPL Horizons ${m.horizonsId}</div>
         <h1>${m.name}</h1>
         <p class="desc">${CRAFT_DESC[m.id] ?? ''}</p>
         <div class="actions"><button class="btn" data-a="fly">${icon('target')} Fly to</button></div>
         <dl class="facts"><dt>Trajectory data</dt><dd>${fmtDay(m.start - J2000)} – ${fmtDay(m.stop - J2000)}</dd></dl>
-        ${enc ? `<h3 class="sub">Encounters (closest approach)</h3><ul class="enc">${enc}</ul>` : ''}`;
+        ${enc ? `<h3 class="sub">Encounters</h3><ul class="enc">${enc}</ul>` : ''}`;
     }
     this.infoBody.innerHTML = html;
     this.infoBody.querySelector('[data-a=fly]')?.addEventListener('click', () => app.focus(id));

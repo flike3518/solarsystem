@@ -12,7 +12,7 @@ export interface Segment extends SegmentMeta {
   s: Float32Array;
 }
 
-export interface Encounter { center: string; jd: number; distance: number }
+export interface Encounter { center: string; jd: number; distance: number; tour: boolean; start: number; stop: number }
 
 export class Spacecraft {
   segments: Segment[] = [];
@@ -34,10 +34,11 @@ export class Spacecraft {
         const d = Math.hypot(seg.s[k * 6], seg.s[k * 6 + 1], seg.s[k * 6 + 2]);
         if (d < best) { best = d; jd = seg.t[k]; }
       }
-      // orbit insertions produce long windows: report the first periapsis only if it is a flyby
-      if (seg.stop - seg.start < 60) this.encounters.push({ center: seg.center, jd, distance: best });
-      else this.encounters.push({ center: seg.center, jd: seg.start, distance: best });
+      // long windows are orbital tours: report their start, plus the closest approach of the whole tour
+      const tour = seg.stop - seg.start >= 60;
+      this.encounters.push({ center: seg.center, jd: tour ? seg.start + 1 : jd, distance: best, tour, start: seg.start, stop: seg.stop });
     }
+    this.encounters.sort((a, b) => a.jd - b.jd);
     this.loaded = true;
   }
 

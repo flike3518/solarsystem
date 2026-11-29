@@ -83,7 +83,7 @@ export function computeEvents(ut: number, craft: Spacecraft[], horizonDays = 3 *
     for (const enc of sc.encounters) {
       const u = enc.jd - J2000 - 69.2 / 86400;
       const name = BODY_MAP.get(enc.center)?.name ?? enc.center;
-      push({ ut: u, title: `${sc.meta.name} at ${name}`, detail: `Closest approach ${Math.round(enc.distance).toLocaleString('en-US')} km from the centre`, kind: 'spacecraft', focus: `sc-${sc.meta.id}` });
+      push({ ut: u, title: `${sc.meta.name} ${enc.tour ? 'arrives at' : 'flies past'} ${name}`, detail: enc.tour ? 'Start of orbital operations' : `Closest approach ${Math.round(enc.distance).toLocaleString('en-US')} km from the centre`, kind: 'spacecraft', focus: `sc-${sc.meta.id}` });
     }
   }
   ev.sort((a, b) => a.ut - b.ut);
@@ -97,7 +97,7 @@ export function missionMilestones(craft: Spacecraft[]): SkyEvent[] {
     out.push({ ut: sc.meta.start - J2000, title: `${sc.meta.name} trajectory begins`, detail: 'Launch / start of JPL ephemeris', kind: 'spacecraft', focus: `sc-${sc.meta.id}`, icon: '✦' });
     for (const enc of sc.encounters) {
       const name = BODY_MAP.get(enc.center)?.name ?? enc.center;
-      out.push({ ut: enc.jd - J2000, title: `${sc.meta.name} · ${name}`, detail: `Closest approach ${Math.round(enc.distance).toLocaleString('en-US')} km`, kind: 'spacecraft', focus: `sc-${sc.meta.id}`, icon: '✦' });
+      out.push({ ut: enc.jd - J2000, title: `${sc.meta.name} · ${name}${enc.tour ? ' arrival' : ' flyby'}`, detail: enc.tour ? `Orbital tour, closest ${Math.round(enc.distance).toLocaleString('en-US')} km` : `Closest approach ${Math.round(enc.distance).toLocaleString('en-US')} km`, kind: 'spacecraft', focus: `sc-${sc.meta.id}`, icon: '✦' });
     }
   }
   return out.sort((a, b) => a.ut - b.ut);

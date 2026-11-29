@@ -209,11 +209,26 @@ export class Ephemeris {
     return eqjToWorld(q[0], q[1], q[2]);
   }
 
+  /**
+   * Earth's terrestrial frame: Greenwich apparent sidereal time on the true equator of date,
+   * rotated back to J2000 through precession and nutation (polar motion neglected).
+   */
+  earthFrame(t: SimTime): [Vec3, Vec3, Vec3] {
+    const g = Astronomy.SiderealTime(t.astro) * 15 * D2R;
+    const rot = Astronomy.Rotation_EQD_EQJ(t.astro);
+    const v = (x: number, y: number, z: number): Vec3 => {
+      const q = Astronomy.RotateVector(rot, new Astronomy.Vector(x, y, z, t.astro));
+      return eqjToWorld(q.x, q.y, q.z);
+    };
+    return [v(Math.cos(g), Math.sin(g), 0), v(-Math.sin(g), Math.cos(g), 0), v(0, 0, 1)];
+  }
+
   /** Body-fixed axes (X: prime meridian, Y: 90°E, Z: north pole) in world coordinates. */
   orientation(def: BodyDef, t: SimTime): [Vec3, Vec3, Vec3] {
     const r = def.rotation;
     switch (r.type) {
       case 'astro': {
+        if (r.body === 'Earth') return this.earthFrame(t);
         const ax = Astronomy.RotationAxis(ASTRO_BODY[r.body], t.astro);
         return bodyFrame(ax.ra * 15, ax.dec, ax.spin);
       }

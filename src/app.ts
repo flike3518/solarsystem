@@ -467,7 +467,9 @@ export class App {
         const sel = this.selected === e.id || this.controls.target.id === e.id;
         // other missions' paths only in system-scale views, so close-ups stay uncluttered
         const systemView = this.controls.distance > 4e7;
-        lines.base.mesh.visible = s.spacecraft && (sel || (s.orbits && active && systemView));
+        // during a body-centred phase seen up close, the coarse heliocentric path is just clutter
+        const inTour = !!(sc.segmentAt(jd) && sc.segmentAt(jd) !== sc.base) && this.controls.distance < 2e8;
+        lines.base.mesh.visible = s.spacecraft && !inTour && (sel || (s.orbits && active && systemView));
         lines.base.uniforms.uOpacity.value = sel ? 1 : 0.5;
         lines.base.uniforms.uWidth.value = sel ? 1.6 : 1.1;
         // selected: the whole mission stays visible; others: only the last two years, fading
@@ -484,9 +486,12 @@ export class App {
             const { pts, ph, n } = segmentPolyline(fineSeg, 60000);
             lines.fine = new TrailLine(n, new THREE.Color(sc.meta.color), 1.3);
             lines.fine.set(pts, ph, n);
-            lines.fine.uniforms.uFadeSpan.value = Math.min(120, (fineSeg.stop - fineSeg.start) * 0.5 + 2);
-            lines.fine.uniforms.uMinAlpha.value = 0.12;
-            lines.fine.uniforms.uFuture.value = 0.1;
+            // flybys: show the whole pass; orbital tours: only the last few weeks and the next few days
+            const tour = fineSeg.stop - fineSeg.start > 60;
+            lines.fine.uniforms.uFadeSpan.value = tour ? 30 : (fineSeg.stop - fineSeg.start) * 0.5 + 1;
+            lines.fine.uniforms.uMinAlpha.value = tour ? 0 : 0.15;
+            lines.fine.uniforms.uFuture.value = tour ? 0.14 : 0.18;
+            lines.fine.uniforms.uFutureSpan.value = tour ? 6 : 1e9;
             this.scene.add(lines.fine.mesh);
           }
           lines.fineSeg = fineSeg;
@@ -583,10 +588,8 @@ export class App {
       }
       let prio = d.rank * 10 - Math.min(9, b.pixels / 50);
       if (this.selected === d.id) prio = -100;
-      if (d.kind === 'asteroid' && b.pixels < 1 && this.selected !== d.id && d.rank > 3) {
-        // minor objects: label only when nearby
-        if (b.distance > 4e7) visible = false;
-      }
+      // in close-ups, only label what is near the focus (plus the planets and the Sun)
+      if (d.kind !== 'planet' && d.kind !== 'star' && this.selected !== d.id && b.distance > Math.max(this.controls.distance * 80, 3e7)) visible = false;
       out.push({ id: d.id, text: d.name, x: p.x, y: p.y, depth: b.distance, priority: prio, kind: d.kind, visible, offset: Math.min(b.pixels / 2, 400) });
     }
     if (s.spacecraft) {

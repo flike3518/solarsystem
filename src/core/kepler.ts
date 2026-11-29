@@ -4,18 +4,25 @@ import type { Vec3 } from './frames';
 /** Solves Kepler's equation for elliptic (e<1) or hyperbolic (e>1) orbits. */
 export function eccentricAnomaly(M: number, e: number): number {
   if (e < 1) {
-    M = M % (2 * Math.PI);
-    let E = e < 0.8 ? M : Math.PI;
-    for (let k = 0; k < 30; k++) {
-      const d = (E - e * Math.sin(E) - M) / (1 - e * Math.cos(E));
-      E -= d;
-      if (Math.abs(d) < 1e-13) break;
+    // reduce to [-π, π] and use safeguarded Newton (bisection fallback) — robust up to e → 1
+    const twoPi = 2 * Math.PI;
+    const k = Math.round(M / twoPi);
+    const m = M - k * twoPi;
+    let lo = -Math.PI, hi = Math.PI;
+    let E = e < 0.8 ? m + e * Math.sin(m) : m < 0 ? -Math.PI * 0.5 : Math.PI * 0.5;
+    for (let it = 0; it < 60; it++) {
+      const f = E - e * Math.sin(E) - m;
+      if (Math.abs(f) < 1e-14) break;
+      if (f > 0) hi = E; else lo = E;
+      let next = E - f / (1 - e * Math.cos(E));
+      if (!(next > lo && next < hi)) next = 0.5 * (lo + hi);
+      E = next;
     }
-    return E;
+    return E + k * twoPi;
   }
   // hyperbolic: M = e sinh H - H
   let H = Math.asinh(M / e);
-  for (let k = 0; k < 50; k++) {
+  for (let it = 0; it < 60; it++) {
     const d = (e * Math.sinh(H) - H - M) / (e * Math.cosh(H) - 1);
     H -= d;
     if (Math.abs(d) < 1e-13) break;
