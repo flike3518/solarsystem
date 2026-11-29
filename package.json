@@ -1,0 +1,31 @@
+{
+  "name": "solarsystem",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A realistic, interactive simulation of the Solar System using real ephemerides, real catalogues and ultra-HD textures.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "assets:fetch": "NODE_USE_ENV_PROXY=1 node scripts/fetch-sources.mjs",
+    "assets:textures": "python3 scripts/build-textures.py",
+    "assets:stars": "node scripts/build-stars.mjs",
+    "assets:smallbodies": "NODE_USE_ENV_PROXY=1 node scripts/build-smallbodies.mjs",
+    "assets:spacecraft": "NODE_USE_ENV_PROXY=1 node scripts/build-spacecraft.mjs",
+    "assets:fixtures": "NODE_USE_ENV_PROXY=1 node scripts/build-fixtures.mjs"
+  },
+  "dependencies": {
+    "astronomy-engine": "2.1.19",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.0",
+    "vitest": "5.1.2"
+  }
+}

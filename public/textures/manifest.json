@@ -1,0 +1,343 @@
+{
+ "ariel": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    3652
+   ]
+  }
+ },
+ "callisto": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "ceres": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "charon": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "deimos": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "dione": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "earth": {
+  "day": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096,
+    8192
+   ]
+  },
+  "night": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096,
+    8192
+   ]
+  },
+  "normal": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096,
+    8192
+   ]
+  }
+ },
+ "enceladus": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "europa": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "ganymede": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    2048
+   ]
+  }
+ },
+ "iapetus": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "io": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "jupiter": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096,
+    7200
+   ]
+  }
+ },
+ "mars": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096,
+    8192
+   ]
+  }
+ },
+ "mercury": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096,
+    8192
+   ]
+  }
+ },
+ "mimas": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "miranda": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "moon": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096,
+    8192
+   ]
+  }
+ },
+ "neptune": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    2048
+   ]
+  }
+ },
+ "oberon": {
+  "color": {
+   "aspect": 1.9979123173277662,
+   "tiers": [
+    957
+   ]
+  }
+ },
+ "phobos": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "pluto": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "rhea": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "saturn": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  },
+  "ring": {
+   "aspect": 512.0,
+   "tiers": [
+    4096
+   ]
+  }
+ },
+ "sky": {
+  "milkyway": {
+   "aspect": 2.0,
+   "refLuminance": 0.0746709406375885,
+   "tiers": [
+    2048,
+    4096,
+    8192
+   ]
+  }
+ },
+ "sun": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "tethys": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "titan": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4040
+   ]
+  }
+ },
+ "titania": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    1722
+   ]
+  }
+ },
+ "triton": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ },
+ "umbriel": {
+  "color": {
+   "aspect": 1.9978260869565216,
+   "tiers": [
+    919
+   ]
+  }
+ },
+ "uranus": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    2048
+   ]
+  }
+ },
+ "venus": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  },
+  "surface": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096,
+    8192
+   ]
+  }
+ },
+ "vesta": {
+  "color": {
+   "aspect": 2.0,
+   "tiers": [
+    1024,
+    4096
+   ]
+  }
+ }
+}

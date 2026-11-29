@@ -1,0 +1,34 @@
+{
+ "source": "NASA/JPL Small-Body Database (https://ssd.jpl.nasa.gov/tools/sbdb_query.html)",
+ "retrieved": "2026-11-29T14:13:58.155Z",
+ "refEpochJD": 2461200.5,
+ "classes": [
+  "MBA",
+  "IMB",
+  "OMB",
+  "MCA",
+  "AMO",
+  "APO",
+  "ATE",
+  "IEO",
+  "TJN",
+  "CEN",
+  "TNO",
+  "AST",
+  "JFc",
+  "HTC",
+  "ETc",
+  "CTc",
+  "JFC",
+  "COM",
+  "PAR",
+  "HYP"
+ ],
+ "notable": 51,
+ "comets": 1806,
+ "asteroids": {
+  "core": 208993,
+  "extended": 1381005,
+  "parts": 4
+ }
+}

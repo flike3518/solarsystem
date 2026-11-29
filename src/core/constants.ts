@@ -1,0 +1,11 @@
+export const AU_KM = 149597870.7;
+export const C_KMS = 299792.458;
+export const DAY_S = 86400;
+export const J2000 = 2451545.0;
+export const D2R = Math.PI / 180;
+export const R2D = 180 / Math.PI;
+/** Gaussian gravitational constant k (rad/day) — heliocentric mean motion n = k / a^1.5 (AU). */
+export const GAUSS_K = 0.01720209895;
+export const GM_SUN = 1.32712440018e11; // km^3/s^2
+export const SUN_RADIUS = 695700; // km (IAU nominal)
+export const OBLIQUITY_J2000 = 23.4392911 * D2R;

@@ -1,0 +1,452 @@
+[
+ {
+  "id": "tex:8k_sun.jpg",
+  "repo": "nickparia/universe-explorer",
+  "ref": "1376f8962b6a8c7b24f17ecb3f70e8c24a951b2e",
+  "path": "public/textures/8k_sun.jpg",
+  "dest": "textures/8k_sun.jpg",
+  "lfs": true,
+  "license": "CC BY 4.0",
+  "credit": "Solar System Scope (solarsystemscope.com), based on NASA imagery"
+ },
+ {
+  "id": "tex:8k_earth_daymap.jpg",
+  "repo": "nickparia/universe-explorer",
+  "ref": "1376f8962b6a8c7b24f17ecb3f70e8c24a951b2e",
+  "path": "public/textures/8k_earth_daymap.jpg",
+  "dest": "textures/8k_earth_daymap.jpg",
+  "lfs": true,
+  "license": "CC BY 4.0",
+  "credit": "Solar System Scope (solarsystemscope.com), based on NASA imagery"
+ },
+ {
+  "id": "tex:8k_earth_nightmap.jpg",
+  "repo": "nickparia/universe-explorer",
+  "ref": "1376f8962b6a8c7b24f17ecb3f70e8c24a951b2e",
+  "path": "public/textures/8k_earth_nightmap.jpg",
+  "dest": "textures/8k_earth_nightmap.jpg",
+  "lfs": true,
+  "license": "CC BY 4.0",
+  "credit": "Solar System Scope (solarsystemscope.com), based on NASA imagery"
+ },
+ {
+  "id": "tex:8k_earth_clouds.jpg",
+  "repo": "nickparia/universe-explorer",
+  "ref": "1376f8962b6a8c7b24f17ecb3f70e8c24a951b2e",
+  "path": "public/textures/8k_earth_clouds.jpg",
+  "dest": "textures/8k_earth_clouds.jpg",
+  "lfs": true,
+  "license": "CC BY 4.0",
+  "credit": "Solar System Scope (solarsystemscope.com), based on NASA imagery"
+ },
+ {
+  "id": "tex:8k_earth_normal_map.jpg",
+  "repo": "nickparia/universe-explorer",
+  "ref": "1376f8962b6a8c7b24f17ecb3f70e8c24a951b2e",
+  "path": "public/textures/8k_earth_normal_map.jpg",
+  "dest": "textures/8k_earth_normal_map.jpg",
+  "lfs": true,
+  "license": "CC BY 4.0",
+  "credit": "Solar System Scope (solarsystemscope.com), based on NASA imagery"
+ },
+ {
+  "id": "tex:8k_moon.jpg",
+  "repo": "nickparia/universe-explorer",
+  "ref": "1376f8962b6a8c7b24f17ecb3f70e8c24a951b2e",
+  "path": "public/textures/8k_moon.jpg",
+  "dest": "textures/8k_moon.jpg",
+  "lfs": true,
+  "license": "CC BY 4.0",
+  "credit": "Solar System Scope (solarsystemscope.com), based on NASA imagery"
+ },
+ {
+  "id": "tex:8k_mars.jpg",
+  "repo": "nickparia/universe-explorer",
+  "ref": "1376f8962b6a8c7b24f17ecb3f70e8c24a951b2e",
+  "path": "public/textures/8k_mars.jpg",
+  "dest": "textures/8k_mars.jpg",
+  "lfs": true,
+  "license": "CC BY 4.0",
+  "credit": "Solar System Scope (solarsystemscope.com), based on NASA imagery"
+ },
+ {
+  "id": "tex:8k_jupiter.jpg",
+  "repo": "nickparia/universe-explorer",
+  "ref": "1376f8962b6a8c7b24f17ecb3f70e8c24a951b2e",
+  "path": "public/textures/8k_jupiter.jpg",
+  "dest": "textures/8k_jupiter.jpg",
+  "lfs": true,
+  "license": "CC BY 4.0",
+  "credit": "Solar System Scope (solarsystemscope.com), based on NASA imagery"
+ },
+ {
+  "id": "tex:8k_saturn.jpg",
+  "repo": "nickparia/universe-explorer",
+  "ref": "1376f8962b6a8c7b24f17ecb3f70e8c24a951b2e",
+  "path": "public/textures/8k_saturn.jpg",
+  "dest": "textures/8k_saturn.jpg",
+  "lfs": true,
+  "license": "CC BY 4.0",
+  "credit": "Solar System Scope (solarsystemscope.com), based on NASA imagery"
+ },
+ {
+  "id": "tex:8k_saturn_ring_alpha.png",
+  "repo": "nickparia/universe-explorer",
+  "ref": "1376f8962b6a8c7b24f17ecb3f70e8c24a951b2e",
+  "path": "public/textures/8k_saturn_ring_alpha.png",
+  "dest": "textures/8k_saturn_ring_alpha.png",
+  "lfs": true,
+  "license": "CC BY 4.0",
+  "credit": "Solar System Scope (solarsystemscope.com), based on NASA imagery"
+ },
+ {
+  "id": "tex:8k_venus_surface.jpg",
+  "repo": "nickparia/universe-explorer",
+  "ref": "1376f8962b6a8c7b24f17ecb3f70e8c24a951b2e",
+  "path": "public/textures/8k_venus_surface.jpg",
+  "dest": "textures/8k_venus_surface.jpg",
+  "lfs": true,
+  "license": "CC BY 4.0",
+  "credit": "Solar System Scope (solarsystemscope.com), based on NASA imagery"
+ },
+ {
+  "id": "tex:4k_venus_atmosphere.jpg",
+  "repo": "nickparia/universe-explorer",
+  "ref": "1376f8962b6a8c7b24f17ecb3f70e8c24a951b2e",
+  "path": "public/textures/4k_venus_atmosphere.jpg",
+  "dest": "textures/4k_venus_atmosphere.jpg",
+  "lfs": true,
+  "license": "CC BY 4.0",
+  "credit": "Solar System Scope (solarsystemscope.com), based on NASA imagery"
+ },
+ {
+  "id": "tex:2k_uranus.jpg",
+  "repo": "nickparia/universe-explorer",
+  "ref": "1376f8962b6a8c7b24f17ecb3f70e8c24a951b2e",
+  "path": "public/textures/2k_uranus.jpg",
+  "dest": "textures/2k_uranus.jpg",
+  "lfs": true,
+  "license": "CC BY 4.0",
+  "credit": "Solar System Scope (solarsystemscope.com), based on NASA imagery"
+ },
+ {
+  "id": "tex:2k_neptune.jpg",
+  "repo": "nickparia/universe-explorer",
+  "ref": "1376f8962b6a8c7b24f17ecb3f70e8c24a951b2e",
+  "path": "public/textures/2k_neptune.jpg",
+  "dest": "textures/2k_neptune.jpg",
+  "lfs": true,
+  "license": "CC BY 4.0",
+  "credit": "Solar System Scope (solarsystemscope.com), based on NASA imagery"
+ },
+ {
+  "id": "tex:8k_mercury.jpg",
+  "repo": "Sachin-Malaghan/AstroVerse",
+  "ref": "14a0024a00bb95969979d4917b0319befc774845",
+  "path": "SourceArt/Textures/SolarSystemScope/8k_mercury.jpg",
+  "dest": "textures/8k_mercury.jpg",
+  "lfs": true,
+  "license": "CC BY 4.0",
+  "credit": "Solar System Scope (solarsystemscope.com), based on NASA imagery"
+ },
+ {
+  "id": "tex:8k_earth_specular_map.jpg",
+  "repo": "justinfeatherstone/featherstoneplesciafarhat_3210_final",
+  "ref": "9969da98e289b0607265d7fb9ff0477ee055bfda",
+  "path": "static/textures/earth/8k_earth_specular_map.jpg",
+  "dest": "textures/8k_earth_specular_map.jpg",
+  "lfs": true,
+  "license": "CC BY 4.0",
+  "credit": "Solar System Scope (solarsystemscope.com), based on NASA imagery"
+ },
+ {
+  "id": "tex:cs_io",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/io.jpg",
+  "dest": "textures/cs_io.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_europa",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/europa.jpg",
+  "dest": "textures/cs_europa.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_ganymede",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/ganymede.jpg",
+  "dest": "textures/cs_ganymede.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_callisto",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/callisto.jpg",
+  "dest": "textures/cs_callisto.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_mimas",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/mimas.jpg",
+  "dest": "textures/cs_mimas.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_enceladus",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/enceladus.jpg",
+  "dest": "textures/cs_enceladus.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_tethys",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/tethys.jpg",
+  "dest": "textures/cs_tethys.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_dione",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/dione.jpg",
+  "dest": "textures/cs_dione.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_rhea",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/rhea.jpg",
+  "dest": "textures/cs_rhea.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_titan",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/titan.jpg",
+  "dest": "textures/cs_titan.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_iapetus",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/iapetus.jpg",
+  "dest": "textures/cs_iapetus.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_miranda",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/miranda.jpg",
+  "dest": "textures/cs_miranda.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_ariel",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/ariel.jpg",
+  "dest": "textures/cs_ariel.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_umbriel",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/umbriel.jpg",
+  "dest": "textures/cs_umbriel.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_titania",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/titania.jpg",
+  "dest": "textures/cs_titania.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_oberon",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/oberon.jpg",
+  "dest": "textures/cs_oberon.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_triton",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/triton.jpg",
+  "dest": "textures/cs_triton.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_charon",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/charon.jpg",
+  "dest": "textures/cs_charon.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_phobos",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/phobos.jpg",
+  "dest": "textures/cs_phobos.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_deimos",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/deimos.jpg",
+  "dest": "textures/cs_deimos.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_ceres",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/ceres.jpg",
+  "dest": "textures/cs_ceres.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_vesta",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/vesta.jpg",
+  "dest": "textures/cs_vesta.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_pluto",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/pluto.jpg",
+  "dest": "textures/cs_pluto.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_jupiter",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/jupiter.jpg",
+  "dest": "textures/cs_jupiter.jpg",
+  "lfs": false,
+  "license": "CC0-1.0 / Public Domain (see planet-texture-credits.md)",
+  "credit": "CosmoScout VR texture set (DLR) \u2013 USGS / NASA / JPL / LPI mosaics"
+ },
+ {
+  "id": "tex:cs_credits",
+  "repo": "cosmoscout/cosmoscout-vr",
+  "ref": "369aad3c5361f52d353dfb1fa8b05b254d89e86b",
+  "path": "plugins/csp-simple-bodies/textures/planet-texture-credits.md",
+  "dest": "textures/cs_planet-texture-credits.md",
+  "lfs": false,
+  "license": "CC0-1.0",
+  "credit": "CosmoScout VR"
+ },
+ {
+  "id": "sky:milkyway_8k",
+  "repo": "pzarzycki/artemis-2",
+  "ref": "aa99c26188006463cc32cb2d27853f2fca5d557b",
+  "path": "public/starmaps/milkyway_2020_8k.exr",
+  "dest": "sky/milkyway_2020_8k.exr",
+  "lfs": true,
+  "license": "Public Domain",
+  "credit": "NASA/Goddard Space Flight Center Scientific Visualization Studio \u2013 Deep Star Maps 2020 (Gaia DR2, ESA/Gaia/DPAC)"
+ },
+ {
+  "id": "data:hyg",
+  "repo": "tiagohm/nebulosa.data",
+  "ref": "7666a30f73379282ed53a0eaabe284466d78ff51",
+  "path": "hyg_v42.csv",
+  "dest": "data/hyg_v42.csv",
+  "lfs": true,
+  "license": "CC BY-SA 4.0",
+  "credit": "HYG Database v4.2, David Nash / astronexus.com"
+ },
+ {
+  "id": "data:constellations.lines.json",
+  "repo": "ofrohn/d3-celestial",
+  "ref": "master",
+  "path": "data/constellations.lines.json",
+  "dest": "data/constellations.lines.json",
+  "lfs": false,
+  "license": "BSD-3-Clause",
+  "credit": "d3-celestial, Olaf Frohn"
+ },
+ {
+  "id": "data:constellations.json",
+  "repo": "ofrohn/d3-celestial",
+  "ref": "master",
+  "path": "data/constellations.json",
+  "dest": "data/constellations.json",
+  "lfs": false,
+  "license": "BSD-3-Clause",
+  "credit": "d3-celestial, Olaf Frohn"
+ }
+]
